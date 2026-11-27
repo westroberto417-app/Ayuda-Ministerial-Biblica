@@ -1,0 +1,115 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --font-hebrew: "Noto Serif Hebrew", "SBL Hebrew", "Times New Roman", serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-size: 17px;
+    scroll-behavior: smooth;
+  }
+
+  html,
+  body {
+    min-height: 100%;
+  }
+
+  .app-canvas {
+    background-color: #CBE7FA;
+    background-image:
+      radial-gradient(at 14% 10%, rgba(235, 247, 255, 0.85) 0px, transparent 54%),
+      radial-gradient(at 86% 24%, rgba(190, 226, 250, 0.65) 0px, transparent 56%),
+      linear-gradient(180deg, #DCF0FD 0%, #CBE7FA 48%, #B5DCF6 100%);
+    background-attachment: fixed;
+  }
+
+  .app-canvas h1,
+  .app-canvas h2,
+  .app-canvas h3,
+  .app-canvas h4 {
+    text-shadow: 0 1px 2px rgba(10, 24, 44, 0.30), 0 2px 6px rgba(10, 24, 44, 0.14);
+  }
+
+  .app-canvas p,
+  .app-canvas span,
+  .app-canvas a,
+  .app-canvas button,
+  .app-canvas li,
+  .app-canvas label,
+  .app-canvas dt,
+  .app-canvas dd,
+  .app-canvas th,
+  .app-canvas td {
+    text-shadow: 0 1px 1.5px rgba(10, 24, 44, 0.18);
+  }
+
+  .app-canvas input,
+  .app-canvas textarea,
+  .app-canvas select {
+    text-shadow: none;
+  }
+
+  .dark .app-canvas {
+    background-color: #120F0D;
+    background-image:
+      radial-gradient(at 15% 8%, rgba(58, 39, 24, 0.38) 0px, transparent 50%),
+      radial-gradient(at 85% 20%, rgba(24, 38, 62, 0.35) 0px, transparent 48%);
+  }
+
+  .dark .app-canvas h1,
+  .dark .app-canvas h2,
+  .dark .app-canvas h3,
+  .dark .app-canvas h4 {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.85);
+  }
+
+  .dark .app-canvas p,
+  .dark .app-canvas span,
+  .dark .app-canvas a,
+  .dark .app-canvas button,
+  .dark .app-canvas li,
+  .dark .app-canvas label,
+  .dark .app-canvas dt,
+  .dark .app-canvas dd,
+  .dark .app-canvas th,
+  .dark .app-canvas td {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.72);
+  }
+
+  .font-hebrew {
+    font-family: var(--font-hebrew);
+    direction: rtl;
+    unicode-bidi: isolate;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media print {
+  header,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  * {
+    text-shadow: none !important;
+  }
+  .print-only-content {
+    width: 100% !important;
+    max-width: none !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+}

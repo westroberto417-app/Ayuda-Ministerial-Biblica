@@ -1,0 +1,1620 @@
+{
+  "rut-1": {
+    "bookId": "rut",
+    "bookName": "Rut",
+    "chapter": 1,
+    "testament": "AT",
+    "historicalContext": "El libro de Rut se sitúa en la época de los jueces, un tiempo marcado por crisis económicas y hambrunas en Israel. Esta historia destaca cómo una mujer extranjera, al elegir la lealtad familiar, se integra profundamente en el linaje del pueblo hebreo.",
+    "primaryManuscript": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+    "source": "dynamic",
+    "verses": [
+      {
+        "verse": 1,
+        "rvr1960": "Aconteció en los días que gobernaban los jueces, que hubo hambre en la tierra. Y un varón de Belén de Judá fue a morar en los campos de Moab, él y su mujer, y dos hijos suyos.",
+        "diarioVivir": "En los días en que los jueces gobernaban Israel, un hambre severa azotó la tierra. Por eso, un hombre de Belén de Judá dejó su casa y se fue a vivir a la tierra de Moab, junto con su esposa y sus dos hijos.",
+        "diarioVivirNote": "Rut 1:1 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Hambre en Judá Cuando los jefes gobernaban en Israel, hubo una época de hambre en Judá. Había un hombre llamado Elimélec, efrateo que vivía en Belén, el cual tuvo que emigrar al país de Moab con su mujer y sus dos hijos.",
+        "originalScript": "וַיְהִ֗י בִּימֵי֙ שְׁפֹ֣ט הַשֹּׁפְטִ֔ים וַיְהִ֥י רָעָ֖ב בָּאָ֑רֶץ וַיֵּ֨לֶךְ אִ֜ישׁ מִבֵּ֧ית לֶ֣חֶם יְהוּדָ֗ה לָגוּר֙ בִּשְׂדֵ֣י מֹואָ֔ב ה֥וּא וְאִשְׁתֹּ֖ו וּשְׁנֵ֥י בָנָֽיו׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      },
+      {
+        "verse": 2,
+        "rvr1960": "El nombre de aquel varón era Elimelec, y el de su mujer, Noemí; y los nombres de sus hijos eran Mahlón y Quelión, efrateos de Belén de Judá. Llegaron, pues, a los campos de Moab, y se quedaron allí.",
+        "diarioVivir": "El hombre se llamaba Elimelec, y el nombre de su esposa era Noemí. Sus dos hijos se llamaban Mahlón y Quelión. Eran efrateos de Belén, en la tierra de Judá. Así que cuando llegaron a Moab se establecieron allí.",
+        "diarioVivirNote": "Rut 1:2 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Su esposa se llamaba Noemí y sus dos hijos se llamaban Majlón y Quilión. Por causa del hambre, ellos se fueron a vivir al país de Moab y allí permanecieron.",
+        "originalScript": "וְשֵׁ֣ם הָאִ֣ישׁ אֱ‍ֽלִימֶ֡לֶךְ וְשֵׁם֩ אִשְׁתֹּ֨ו נָעֳמִ֜י וְשֵׁ֥ם שְׁנֵֽי־בָנָ֣יו ׀ מַחְלֹ֤ון וְכִלְיֹון֙ אֶפְרָתִ֔ים מִבֵּ֥ית לֶ֖חֶם יְהוּדָ֑ה וַיָּבֹ֥אוּ שְׂדֵי־מֹואָ֖ב וַיִּֽהְיוּ־שָֽׁם׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      },
+      {
+        "verse": 3,
+        "rvr1960": "Y murió Elimelec, marido de Noemí, y quedó ella con sus dos hijos,",
+        "diarioVivir": "Tiempo después murió Elimelec, y Noemí quedó sola con sus dos hijos.",
+        "diarioVivirNote": "Rut 1:3 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Elimélec murió dejando sola a Noemí y a sus dos hijos.",
+        "originalScript": "וַיָּ֥מָת אֱלִימֶ֖לֶךְ אִ֣ישׁ נָעֳמִ֑י וַתִּשָּׁאֵ֥ר הִ֖יא וּשְׁנֵ֥י בָנֶֽיהָ׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      },
+      {
+        "verse": 4,
+        "rvr1960": "los cuales tomaron para sí mujeres moabitas; el nombre de una era Orfa, y el nombre de la otra, Rut; y habitaron allí unos diez años.",
+        "diarioVivir": "Ellos se casaron con mujeres moabitas. Uno se casó con una mujer llamada Orfa y el otro con una mujer llamada Rut. Pero unos diez años después",
+        "diarioVivirNote": "Rut 1:4 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Después, ellos se casaron con mujeres moabitas; una se llamaba Orfa y la otra Rut. Pasaron alrededor de diez años y",
+        "originalScript": "וַיִּשְׂא֣וּ לָהֶ֗ם נָשִׁים֙ מֹֽאֲבִיֹּ֔ות שֵׁ֤ם הָֽאַחַת֙ עָרְפָּ֔ה וְשֵׁ֥ם הַשֵּׁנִ֖ית ר֑וּת וַיֵּ֥שְׁבוּ שָׁ֖ם כְּעֶ֥שֶׂר שָׁנִֽים׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      },
+      {
+        "verse": 5,
+        "rvr1960": "Y murieron también los dos, Mahlón y Quelión, quedando así la mujer desamparada de sus dos hijos y de su marido.",
+        "diarioVivir": "murieron tanto Mahlón como Quelión. Entonces, Noemí quedó sola, sin sus dos hijos y sin su esposo.",
+        "diarioVivirNote": "Rut 1:5 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Majlón y Quilión también murieron. Así que Noemí quedó sola, pues no tenía esposo ni hijos.",
+        "originalScript": "וַיָּמ֥וּתוּ גַם־שְׁנֵיהֶ֖ם מַחְלֹ֣ון וְכִלְיֹ֑ון וַתִּשָּׁאֵר֙ הָֽאִשָּׁ֔ה מִשְּׁנֵ֥י יְלָדֶ֖יהָ וּמֵאִישָֽׁהּ׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      },
+      {
+        "verse": 6,
+        "rvr1960": "Entonces se levantó con sus nueras, y regresó de los campos de Moab; porque oyó en el campo de Moab que Jehová había visitado a su pueblo para darles pan.",
+        "diarioVivir": "Estando en Moab, Noemí se enteró de que el SEÑOR había bendecido a su pueblo en Judá al volver a darle buenas cosechas. Entonces Noemí y sus nueras se prepararon para salir de Moab y regresar a su tierra natal.",
+        "diarioVivirNote": "Rut 1:6 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Noemí vuelve a casa Cuando Noemí se enteró de que el SEÑOR le había dado una buena cosecha a su pueblo, ella y sus dos nueras se prepararon para irse de Moab.",
+        "originalScript": "וַתָּ֤קָם הִיא֙ וְכַלֹּתֶ֔יהָ וַתָּ֖שָׁב מִשְּׂדֵ֣י מֹואָ֑ב כִּ֤י שָֽׁמְעָה֙ בִּשְׂדֵ֣ה מֹואָ֔ב כִּֽי־פָקַ֤ד יְהוָה֙ אֶת־עַמֹּ֔ו לָתֵ֥ת לָהֶ֖ם לָֽחֶם׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      },
+      {
+        "verse": 7,
+        "rvr1960": "Salió, pues, del lugar donde había estado, y con ella sus dos nueras, y comenzaron a caminar para volverse a la tierra de Judá.",
+        "diarioVivir": "Acompañada por sus dos nueras, partió del lugar donde vivía y tomó el camino que las llevaría de regreso a Judá.",
+        "diarioVivirNote": "Rut 1:7 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Así que Noemí se fue con sus dos nueras del lugar donde había vivido antes y juntas se dispusieron a recorrer el camino de vuelta a Judá.",
+        "originalScript": "וַתֵּצֵ֗א מִן־הַמָּקֹום֙ אֲשֶׁ֣ר הָיְתָה־שָׁ֔מָּה וּשְׁתֵּ֥י כַלֹּתֶ֖יהָ עִמָּ֑הּ וַתֵּלַ֣כְנָה בַדֶּ֔רֶךְ לָשׁ֖וּב אֶל־אֶ֥רֶץ יְהוּדָֽה׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      },
+      {
+        "verse": 8,
+        "rvr1960": "Y Noemí dijo a sus dos nueras: Andad, volveos cada una a la casa de su madre; Jehová haga con vosotras misericordia, como la habéis hecho con los muertos y conmigo.",
+        "diarioVivir": "Sin embargo, ya puestas en camino, Noemí les dijo a sus dos nueras: —Vuelva cada una a la casa de su madre, y que el SEÑOR las recompense por la bondad que mostraron a sus esposos y a mí.",
+        "diarioVivirNote": "Rut 1:8 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Pero entonces Noemí les dijo a sus dos nueras: —¿No quieren volver cada una a su casa con su mamá? Ustedes han sido muy buenas conmigo y con sus esposos. ¡Que así también el SEÑOR sea bueno y leal con ustedes!",
+        "originalScript": "וַתֹּ֤אמֶר נָעֳמִי֙ לִשְׁתֵּ֣י כַלֹּתֶ֔יהָ לֵ֣כְנָה שֹּׁ֔בְנָה אִשָּׁ֖ה לְבֵ֣ית אִמָּ֑הּ [יַעֲשֶׂה כ] (יַ֣עַשׂ ק) יְהוָ֤ה עִמָּכֶם֙ חֶ֔סֶד כַּאֲשֶׁ֧ר עֲשִׂיתֶ֛ם עִם־הַמֵּתִ֖ים וְעִמָּדִֽי׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      },
+      {
+        "verse": 9,
+        "rvr1960": "Os conceda Jehová que halléis descanso, cada una en casa de su marido. Luego las besó, y ellas alzaron su voz y lloraron,",
+        "diarioVivir": "Que el SEÑOR las bendiga con la seguridad de un nuevo matrimonio. Entonces les dio un beso de despedida y todas se echaron a llorar desconsoladas.",
+        "diarioVivirNote": "Rut 1:9 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "¡Que el SEÑOR permita que encuentren esposos y tengan un hogar feliz! Luego Noemí las besó, pero ellas rompieron en llanto,",
+        "originalScript": "יִתֵּ֤ן יְהוָה֙ לָכֶ֔ם וּמְצֶ֣אןָ מְנוּחָ֔ה אִשָּׁ֖ה בֵּ֣ית אִישָׁ֑הּ וַתִּשַּׁ֣ק לָהֶ֔ן וַתִּשֶּׂ֥אנָה קֹולָ֖ן וַתִּבְכֶּֽינָה׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      },
+      {
+        "verse": 10,
+        "rvr1960": "y le dijeron: Ciertamente nosotras iremos contigo a tu pueblo.",
+        "diarioVivir": "—No —le dijeron—, queremos ir contigo a tu pueblo.",
+        "diarioVivirNote": "Rut 1:10 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "y le dijeron: —No, nosotras queremos regresar contigo a tu pueblo.",
+        "originalScript": "וַתֹּאמַ֖רְנָה־לָּ֑הּ כִּי־אִתָּ֥ךְ נָשׁ֖וּב לְעַמֵּֽךְ׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      },
+      {
+        "verse": 11,
+        "rvr1960": "Y Noemí respondió: Volveos, hijas mías; ¿para qué habéis de ir conmigo? ¿Tengo yo más hijos en el vientre, que puedan ser vuestros maridos?",
+        "diarioVivir": "Pero Noemí respondió: —¿Por qué habrían de continuar conmigo? ¿Acaso puedo tener más hijos que crezcan y sean sus esposos?",
+        "diarioVivirNote": "Rut 1:11 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Noemí les dijo: —Por favor, váyanse, hijas mías. ¿Por qué tienen que irse conmigo? No me quedan más hijos que puedan casarse con ustedes.",
+        "originalScript": "וַתֹּ֤אמֶר נָעֳמִי֙ שֹׁ֣בְנָה בְנֹתַ֔י לָ֥מָּה תֵלַ֖כְנָה עִמִּ֑י הַֽעֹֽוד־לִ֤י בָנִים֙ בְּֽמֵעַ֔י וְהָי֥וּ לָכֶ֖ם לַאֲנָשִֽׁים׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      },
+      {
+        "verse": 12,
+        "rvr1960": "Volveos, hijas mías, e idos; porque yo ya soy vieja para tener marido. Y aunque dijese: Esperanza tengo, y esta noche estuviese con marido, y aun diese a luz hijos,",
+        "diarioVivir": "No, hijas mías, regresen a la casa de sus padres, porque ya soy demasiado vieja para volverme a casar. Aunque fuera posible, y me casara esta misma noche y tuviera hijos varones, entonces, ¿qué?",
+        "diarioVivirNote": "Rut 1:12 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "¡Váyanse! ¡Regresen a su tierra, hijas! Además, ya estoy demasiado vieja para quedar embarazada. Y aunque tuviera esa esperanza y quedara embarazada esta misma noche,",
+        "originalScript": "שֹׁ֤בְנָה בְנֹתַי֙ לֵ֔כְןָ כִּ֥י זָקַ֖נְתִּי מִהְיֹ֣ות לְאִ֑ישׁ כִּ֤י אָמַ֙רְתִּי֙ יֶשׁ־לִ֣י תִקְוָ֔ה גַּ֣ם הָיִ֤יתִי הַלַּ֙יְלָה֙ לְאִ֔ישׁ וְגַ֖ם יָלַ֥דְתִּי בָנִֽים׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      },
+      {
+        "verse": 13,
+        "rvr1960": "¿habíais vosotras de esperarlos hasta que fuesen grandes? ¿Habíais de quedaros sin casar por amor a ellos? No, hijas mías; que mayor amargura tengo yo que vosotras, pues la mano de Jehová ha salido contra mí.",
+        "diarioVivir": "¿Esperarían ustedes hasta que ellos crecieran y se negarían a casarse con algún otro? ¡Por supuesto que no, hijas mías! La situación es mucho más amarga para mí que para ustedes, porque el SEÑOR mismo ha levantado su puño contra mí.",
+        "diarioVivirNote": "Rut 1:13 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "tendrían ustedes que esperar hasta que mis hijos llegaran a ser hombres antes de casarse con ellos. No puedo obligarlas a que esperen tanto tiempo sin esposo porque la vida es más dura para mí que para ustedes, pues el SEÑOR está en contra mía.",
+        "originalScript": "הֲלָהֵ֣ן ׀ תְּשַׂבֵּ֗רְנָה עַ֚ד אֲשֶׁ֣ר יִגְדָּ֔לוּ הֲלָהֵן֙ תֵּֽעָגֵ֔נָה לְבִלְתִּ֖י הֱיֹ֣ות לְאִ֑ישׁ אַ֣ל בְּנֹתַ֗י כִּֽי־מַר־לִ֤י מְאֹד֙ מִכֶּ֔ם כִּֽי־יָצְאָ֥ה בִ֖י יַד־יְהוָֽה׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      },
+      {
+        "verse": 14,
+        "rvr1960": "Y ellas alzaron otra vez su voz y lloraron; y Orfa besó a su suegra, mas Rut se quedó con ella.",
+        "diarioVivir": "Entonces volvieron a llorar juntas y Orfa se despidió de su suegra con un beso, pero Rut se aferró con firmeza a Noemí.",
+        "diarioVivirNote": "Rut 1:14 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Entonces ellas empezaron a llorar. Orfa se despidió con un beso de su suegra y se fue, pero Rut se quedó junto a ella.",
+        "originalScript": "וַתִּשֶּׂ֣נָה קֹולָ֔ן וַתִּבְכֶּ֖ינָה עֹ֑וד וַתִּשַּׁ֤ק עָרְפָּה֙ לַחֲמֹותָ֔הּ וְר֖וּת דָּ֥בְקָה בָּֽהּ׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      },
+      {
+        "verse": 15,
+        "rvr1960": "Y Noemí dijo: He aquí tu cuñada se ha vuelto a su pueblo y a sus dioses; vuélvete tú tras ella.",
+        "diarioVivir": "—Mira —le dijo Noemí—, tu cuñada regresó a su pueblo y a sus dioses. Tú deberías hacer lo mismo.",
+        "diarioVivirNote": "Rut 1:15 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Noemí dijo: —Mira, tu concuñada regresó con su gente y con sus dioses. Síguela.",
+        "originalScript": "וַתֹּ֗אמֶר הִנֵּה֙ שָׁ֣בָה יְבִמְתֵּ֔ךְ אֶל־עַמָּ֖הּ וְאֶל־אֱלֹהֶ֑יהָ שׁ֖וּבִי אַחֲרֵ֥י יְבִמְתֵּֽךְ׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      },
+      {
+        "verse": 16,
+        "rvr1960": "Respondió Rut: No me ruegues que te deje, y me aparte de ti; porque a dondequiera que tú fueres, iré yo, y dondequiera que vivieres, viviré. Tu pueblo será mi pueblo, y tu Dios mi Dios.",
+        "diarioVivir": "Pero Rut respondió: —No me pidas que te deje y regrese a mi pueblo. A donde tú vayas, yo iré; dondequiera que tú vivas, yo viviré. Tu pueblo será mi pueblo, y tu Dios será mi Dios.",
+        "diarioVivirNote": "Rut 1:16 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Pero Rut le dijo: —¡No me obligues a abandonarte y separarme de ti! »A donde tú vayas, iré yo; y donde vivas tú, viviré yo. Tu pueblo será mi pueblo, y tu Dios será mi Dios.",
+        "originalScript": "וַתֹּ֤אמֶר רוּת֙ אַל־תִּפְגְּעִי־בִ֔י לְעָזְבֵ֖ךְ לָשׁ֣וּב מֵאַחֲרָ֑יִךְ כִּ֠י אֶל־אֲשֶׁ֨ר תֵּלְכִ֜י אֵלֵ֗ךְ וּבַאֲשֶׁ֤ר תָּלִ֙ינִי֙ אָלִ֔ין עַמֵּ֣ךְ עַמִּ֔י וֵאלֹהַ֖יִךְ אֱלֹהָֽי׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      },
+      {
+        "verse": 17,
+        "rvr1960": "Donde tú murieres, moriré yo, y allí seré sepultada; así me haga Jehová, y aun me añada, que sólo la muerte hará separación entre nosotras dos.",
+        "diarioVivir": "Donde tú mueras, allí moriré y allí me enterrarán. ¡Que Dios me castigue severamente si permito que algo nos separe, aparte de la muerte!",
+        "diarioVivirNote": "Rut 1:17 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Donde tú mueras, yo moriré y seré sepultada. ¡Que el SEÑOR me castigue con severidad si no cumplo con esta promesa: sólo la muerte nos separará!",
+        "originalScript": "בַּאֲשֶׁ֤ר תָּמ֙וּתִי֙ אָמ֔וּת וְשָׁ֖ם אֶקָּבֵ֑ר כֹּה֩ יַעֲשֶׂ֨ה יְהוָ֥ה לִי֙ וְכֹ֣ה יֹסִ֔יף כִּ֣י הַמָּ֔וֶת יַפְרִ֖יד בֵּינִ֥י וּבֵינֵֽךְ׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      },
+      {
+        "verse": 18,
+        "rvr1960": "Y viendo Noemí que estaba tan resuelta a ir con ella, no dijo más.",
+        "diarioVivir": "Cuando Noemí vio que Rut estaba decidida a irse con ella, no insistió más.",
+        "diarioVivirNote": "Rut 1:18 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Noemí se dio cuenta de que Rut estaba muy decidida a irse con ella, y dejó de discutir.",
+        "originalScript": "וַתֵּ֕רֶא כִּֽי־מִתְאַמֶּ֥צֶת הִ֖יא לָלֶ֣כֶת אִתָּ֑הּ וַתֶּחְדַּ֖ל לְדַבֵּ֥ר אֵלֶֽיהָ׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      },
+      {
+        "verse": 19,
+        "rvr1960": "Anduvieron, pues, ellas dos hasta que llegaron a Belén; y aconteció que habiendo entrado en Belén, toda la ciudad se conmovió por causa de ellas, y decían: ¿No es ésta Noemí?",
+        "diarioVivir": "De modo que las dos siguieron el viaje. Cuando entraron a Belén, todo el pueblo se conmocionó por causa de su llegada. —¿De verdad es Noemí? —preguntaban las mujeres.",
+        "diarioVivirNote": "Rut 1:19 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Así que las dos emprendieron el camino hasta que llegaron a Belén. Al llegar se formó un alboroto, todo el pueblo hablaba de ellas. Las mujeres decían: —¿No es esa Noemí?",
+        "originalScript": "וַתֵּלַ֣כְנָה שְׁתֵּיהֶ֔ם עַד־בֹּאָ֖נָה בֵּ֣ית לָ֑חֶם וַיְהִ֗י כְּבֹאָ֙נָה֙ בֵּ֣ית לֶ֔חֶם וַתֵּהֹ֤ם כָּל־הָעִיר֙ עֲלֵיהֶ֔ן וַתֹּאמַ֖רְנָה הֲזֹ֥את נָעֳמִֽי׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      },
+      {
+        "verse": 20,
+        "rvr1960": "Y ella les respondía: No me llaméis Noemí, sino llamadme Mara; porque en grande amargura me ha puesto el Todopoderoso.",
+        "diarioVivir": "—No me llamen Noemí —contestó ella—. Más bien llámenme Mara, porque el Todopoderoso me ha hecho la vida muy amarga.",
+        "diarioVivirNote": "Rut 1:20 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Pero ella les decía: —No me llamen Noemí, llámenme Mara porque Dios Todopoderoso me ha dado tristeza.",
+        "originalScript": "וַתֹּ֣אמֶר אֲלֵיהֶ֔ן אַל־תִּקְרֶ֥אנָה לִ֖י נָעֳמִ֑י קְרֶ֤אןָ לִי֙ מָרָ֔א כִּי־הֵמַ֥ר שַׁדַּ֛י לִ֖י מְאֹֽד׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      },
+      {
+        "verse": 21,
+        "rvr1960": "Yo me fui llena, pero Jehová me ha vuelto con las manos vacías. ¿Por qué me llamaréis Noemí, ya que Jehová ha dado testimonio contra mí, y el Todopoderoso me ha afligido?",
+        "diarioVivir": "Me fui llena, pero el SEÑOR me ha traído vacía a casa. ¿Por qué llamarme Noemí cuando el SEÑOR me ha hecho sufrir y el Todopoderoso ha enviado semejante tragedia sobre mí?",
+        "diarioVivirNote": "Rut 1:21 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Cuando me fui de aquí, tenía en abundancia; pero ahora regreso sin nada porque así lo quiso el SEÑOR. Por eso ustedes no deben llamarme Noemí, porque el SEÑOR Todopoderoso ha sido muy duro conmigo.",
+        "originalScript": "אֲנִי֙ מְלֵאָ֣ה הָלַ֔כְתִּי וְרֵיקָ֖ם הֱשִׁיבַ֣נִי יְהוָ֑ה לָ֣מָּה תִקְרֶ֤אנָה לִי֙ נָעֳמִ֔י וַֽיהוָה֙ עָ֣נָה בִ֔י וְשַׁדַּ֖י הֵ֥רַֽע לִֽי׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      },
+      {
+        "verse": 22,
+        "rvr1960": "Así volvió Noemí, y Rut la moabita su nuera con ella; volvió de los campos de Moab, y llegaron a Belén al comienzo de la siega de la cebada.",
+        "diarioVivir": "Así que Noemí regresó de Moab acompañada de su nuera Rut, la joven moabita. Llegaron a Belén a fines de la primavera, al comienzo de la cosecha de la cebada.",
+        "diarioVivirNote": "Rut 1:22 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Así fue como Noemí y Rut, su nuera moabita, regresaron de Moab. Llegaron a Belén cuando comenzaba la cosecha de cebada.",
+        "originalScript": "וַתָּ֣שָׁב נָעֳמִ֗י וְר֨וּת הַמֹּואֲבִיָּ֤ה כַלָּתָהּ֙ עִמָּ֔הּ הַשָּׁ֖בָה מִשְּׂדֵ֣י מֹואָ֑ב וְהֵ֗מָּה בָּ֚אוּ בֵּ֣ית לֶ֔חֶם בִּתְחִלַּ֖ת קְצִ֥יר שְׂעֹרִֽים׃",
+        "originalTranslit": "",
+        "originalLanguage": "Hebreo",
+        "manuscriptWitness": "Texto Masorético (Códice de Leningrado B19ᴬ) · Rollos del Mar Muerto · LXX",
+        "lexicon": []
+      }
+    ]
+  },
+  "jhn-3": {
+    "bookId": "jhn",
+    "bookName": "Juan",
+    "chapter": 3,
+    "testament": "NT",
+    "historicalContext": "El capítulo 3 narra el encuentro nocturno entre Jesús y Nicodemo, un líder religioso que representaba las expectativas del judaísmo tradicional. Este diálogo expone el choque entre el legalismo antiguo y la necesidad de una transformación espiritual interna para acceder al reino de Dios.",
+    "primaryManuscript": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+    "source": "dynamic",
+    "verses": [
+      {
+        "verse": 1,
+        "rvr1960": "Había un hombre de los fariseos que se llamaba Nicodemo, un principal entre los judíos.",
+        "diarioVivir": "Había un hombre llamado Nicodemo, un líder religioso judío, de los fariseos.",
+        "diarioVivirNote": "Juan 3:1 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Jesús y Nicodemo Había un hombre llamado Nicodemo, era de los fariseos y líder importante de los judíos.",
+        "originalScript": "Ἦν δὲ ἄνθρωπος ἐκ τῶν Φαρισαίων, Νικόδημος ὄνομα αὐτῷ, ἄρχων τῶν Ἰουδαίων·",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "Ἦν",
+            "transliteration": "Griego Koiné",
+            "strong": "G1510",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1510",
+            "semanticNote": "Término original indexado en Juan 3:1."
+          },
+          {
+            "word": "Ἦν",
+            "transliteration": "Griego Koiné",
+            "strong": "G1161",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1161",
+            "semanticNote": "Término original indexado en Juan 3:1."
+          },
+          {
+            "word": "Ἦν",
+            "transliteration": "Griego Koiné",
+            "strong": "G444",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G444",
+            "semanticNote": "Término original indexado en Juan 3:1."
+          }
+        ]
+      },
+      {
+        "verse": 2,
+        "rvr1960": "Este vino a Jesús de noche, y le dijo: Rabí, sabemos que has venido de Dios como maestro; porque nadie puede hacer estas señales que tú haces, si no está Dios con él.",
+        "diarioVivir": "Una noche, fue a hablar con Jesús: —Rabí —le dijo—, todos sabemos que Dios te ha enviado para enseñarnos. Las señales milagrosas que haces son la prueba de que Dios está contigo.",
+        "diarioVivirNote": "Juan 3:2 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Este fue de noche a donde estaba Jesús y le dijo: —Maestro, nosotros sabemos que Dios te envió a enseñarnos porque nadie sin la ayuda de Dios puede hacer las señales milagrosas que tú haces.",
+        "originalScript": "οὗτος ἦλθεν πρὸς αὐτὸν νυκτὸς καὶ εἶπεν αὐτῷ· ῥαββεί, οἴδαμεν ὅτι ἀπὸ θεοῦ ἐλήλυθας διδάσκαλος· οὐδεὶς γὰρ δύναται ταῦτα τὰ σημεῖα ποιεῖν ἃ σὺ ποιεῖς, ἐὰν μὴ ᾖ ὁ θεὸς μετ’ αὐτοῦ.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "οὗτος",
+            "transliteration": "Griego Koiné",
+            "strong": "G3778",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3778",
+            "semanticNote": "Término original indexado en Juan 3:2."
+          },
+          {
+            "word": "οὗτος",
+            "transliteration": "Griego Koiné",
+            "strong": "G2064",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2064",
+            "semanticNote": "Término original indexado en Juan 3:2."
+          },
+          {
+            "word": "οὗτος",
+            "transliteration": "Griego Koiné",
+            "strong": "G4314",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G4314",
+            "semanticNote": "Término original indexado en Juan 3:2."
+          }
+        ]
+      },
+      {
+        "verse": 3,
+        "rvr1960": "Respondió Jesús y le dijo: De cierto, de cierto te digo, que el que no naciere de nuevo, no puede ver el reino de Dios.",
+        "diarioVivir": "Jesús le respondió: —Te digo la verdad, a menos que nazcas de nuevo, no puedes ver el reino de Dios.",
+        "diarioVivirNote": "Juan 3:3 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Jesús le respondió: —Te digo la verdad: el que no nace de nuevo, no puede tener parte en el reino de Dios.",
+        "originalScript": "ἀπεκρίθη Ἰησοῦς καὶ εἶπεν αὐτῷ· ἀμὴν ἀμὴν λέγω σοι, ἐὰν μή τις γεννηθῇ ἄνωθεν, οὐ δύναται ἰδεῖν τὴν βασιλείαν τοῦ θεοῦ.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "ἀπεκρίθη",
+            "transliteration": "Griego Koiné",
+            "strong": "G611",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G611",
+            "semanticNote": "Término original indexado en Juan 3:3."
+          },
+          {
+            "word": "ἀπεκρίθη",
+            "transliteration": "Griego Koiné",
+            "strong": "G2424",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2424",
+            "semanticNote": "Término original indexado en Juan 3:3."
+          },
+          {
+            "word": "ἀπεκρίθη",
+            "transliteration": "Griego Koiné",
+            "strong": "G2532",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2532",
+            "semanticNote": "Término original indexado en Juan 3:3."
+          }
+        ]
+      },
+      {
+        "verse": 4,
+        "rvr1960": "Nicodemo le dijo: ¿Cómo puede un hombre nacer siendo viejo? ¿Puede acaso entrar por segunda vez en el vientre de su madre, y nacer?",
+        "diarioVivir": "—¿Qué quieres decir? —exclamó Nicodemo—. ¿Cómo puede un hombre mayor volver al vientre de su madre y nacer de nuevo?",
+        "diarioVivirNote": "Juan 3:4 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Nicodemo le dijo: —Pero si uno ya es viejo, ¿cómo puede nacer de nuevo? ¿Acaso puede regresar al vientre de su mamá y nacer otra vez?",
+        "originalScript": "λέγει πρὸς αὐτὸν ὁ Νικόδημος· πῶς δύναται ἄνθρωπος γεννηθῆναι γέρων ὤν; μὴ δύναται εἰς τὴν κοιλίαν τῆς μητρὸς αὐτοῦ δεύτερον εἰσελθεῖν καὶ γεννηθῆναι;",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "λέγει",
+            "transliteration": "Griego Koiné",
+            "strong": "G3004",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3004",
+            "semanticNote": "Término original indexado en Juan 3:4."
+          },
+          {
+            "word": "λέγει",
+            "transliteration": "Griego Koiné",
+            "strong": "G4314",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G4314",
+            "semanticNote": "Término original indexado en Juan 3:4."
+          },
+          {
+            "word": "λέγει",
+            "transliteration": "Griego Koiné",
+            "strong": "G846",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G846",
+            "semanticNote": "Término original indexado en Juan 3:4."
+          }
+        ]
+      },
+      {
+        "verse": 5,
+        "rvr1960": "Respondió Jesús: De cierto, de cierto te digo, que el que no naciere de agua y del Espíritu, no puede entrar en el reino de Dios.",
+        "diarioVivir": "Jesús le contestó: —Te digo la verdad, nadie puede entrar en el reino de Dios si no nace de agua y del Espíritu.",
+        "diarioVivirNote": "Juan 3:5 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Jesús respondió: —Te digo la verdad: el que no nace de agua y del Espíritu, no puede entrar al reino de Dios.",
+        "originalScript": "ἀπεκρίθη Ἰησοῦς· ἀμὴν ἀμὴν λέγω σοι, ἐὰν μή τις γεννηθῇ ἐξ ὕδατος καὶ πνεύματος, οὐ δύναται εἰσελθεῖν εἰς τὴν βασιλείαν τῶν οὐρανῶν.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "ἀπεκρίθη",
+            "transliteration": "Griego Koiné",
+            "strong": "G611",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G611",
+            "semanticNote": "Término original indexado en Juan 3:5."
+          },
+          {
+            "word": "ἀπεκρίθη",
+            "transliteration": "Griego Koiné",
+            "strong": "G2424",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2424",
+            "semanticNote": "Término original indexado en Juan 3:5."
+          },
+          {
+            "word": "ἀπεκρίθη",
+            "transliteration": "Griego Koiné",
+            "strong": "G281",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G281",
+            "semanticNote": "Término original indexado en Juan 3:5."
+          }
+        ]
+      },
+      {
+        "verse": 6,
+        "rvr1960": "Lo que es nacido de la carne, carne es; y lo que es nacido del Espíritu, espíritu es.",
+        "diarioVivir": "El ser humano solo puede reproducir la vida humana, pero la vida espiritual nace del Espíritu Santo.",
+        "diarioVivirNote": "Juan 3:6 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "El que nace de padres humanos tiene vida física, pero el que nace del Espíritu tiene vida espiritual.",
+        "originalScript": "τὸ γεγεννημένον ἐκ τῆς σαρκὸς σάρξ ἐστιν, καὶ τὸ γεγεννημένον ἐκ τοῦ πνεύματος πνεῦμά ἐστιν.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "τὸ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3588",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3588",
+            "semanticNote": "Término original indexado en Juan 3:6."
+          },
+          {
+            "word": "τὸ",
+            "transliteration": "Griego Koiné",
+            "strong": "G1080",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1080",
+            "semanticNote": "Término original indexado en Juan 3:6."
+          },
+          {
+            "word": "τὸ",
+            "transliteration": "Griego Koiné",
+            "strong": "G1537",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1537",
+            "semanticNote": "Término original indexado en Juan 3:6."
+          }
+        ]
+      },
+      {
+        "verse": 7,
+        "rvr1960": "No te maravilles de que te dije: Os es necesario nacer de nuevo.",
+        "diarioVivir": "Así que no te sorprendas cuando digo: “Tienen que nacer de nuevo”.",
+        "diarioVivirNote": "Juan 3:7 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "No te sorprendas si te digo: “Ustedes tienen que nacer de nuevo”.",
+        "originalScript": "μὴ θαυμάσῃς ὅτι εἶπόν σοι· δεῖ ὑμᾶς γεννηθῆναι ἄνωθεν.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "μὴ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3361",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3361",
+            "semanticNote": "Término original indexado en Juan 3:7."
+          },
+          {
+            "word": "μὴ",
+            "transliteration": "Griego Koiné",
+            "strong": "G2296",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2296",
+            "semanticNote": "Término original indexado en Juan 3:7."
+          },
+          {
+            "word": "μὴ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3754",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3754",
+            "semanticNote": "Término original indexado en Juan 3:7."
+          }
+        ]
+      },
+      {
+        "verse": 8,
+        "rvr1960": "El viento sopla de donde quiere, y oyes su sonido; mas ni sabes de dónde viene, ni a dónde va; así es todo aquel que es nacido del Espíritu.",
+        "diarioVivir": "El viento sopla hacia donde quiere. De la misma manera que oyes el viento pero no sabes de dónde viene ni adónde va, tampoco puedes explicar cómo las personas nacen del Espíritu.",
+        "diarioVivirNote": "Juan 3:8 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "El viento sopla para donde quiere ir. Tú lo escuchas soplar pero no sabes de dónde viene ni para dónde va. Así es con todos los que nacen del Espíritu.",
+        "originalScript": "τὸ πνεῦμα ὅπου θέλει πνεῖ, καὶ τὴν φωνὴν αὐτοῦ ἀκούεις, ἀλλ’ οὐκ οἶδας πόθεν ἔρχεται καὶ ποῦ ὑπάγει· οὕτως ἐστὶν πᾶς ὁ γεγεννημένος ἐκ τοῦ πνεύματος.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "τὸ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3588",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3588",
+            "semanticNote": "Término original indexado en Juan 3:8."
+          },
+          {
+            "word": "τὸ",
+            "transliteration": "Griego Koiné",
+            "strong": "G4151",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G4151",
+            "semanticNote": "Término original indexado en Juan 3:8."
+          },
+          {
+            "word": "τὸ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3699",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3699",
+            "semanticNote": "Término original indexado en Juan 3:8."
+          }
+        ]
+      },
+      {
+        "verse": 9,
+        "rvr1960": "Respondió Nicodemo y le dijo: ¿Cómo puede hacerse esto?",
+        "diarioVivir": "—¿Cómo es posible todo esto? —preguntó Nicodemo.",
+        "diarioVivirNote": "Juan 3:9 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Nicodemo le respondió: —¿Cómo puede ser posible?",
+        "originalScript": "ἀπεκρίθη Νικόδημος καὶ εἶπεν αὐτῷ· πῶς δύναται ταῦτα γενέσθαι;",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "ἀπεκρίθη",
+            "transliteration": "Griego Koiné",
+            "strong": "G611",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G611",
+            "semanticNote": "Término original indexado en Juan 3:9."
+          },
+          {
+            "word": "ἀπεκρίθη",
+            "transliteration": "Griego Koiné",
+            "strong": "G3530",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3530",
+            "semanticNote": "Término original indexado en Juan 3:9."
+          },
+          {
+            "word": "ἀπεκρίθη",
+            "transliteration": "Griego Koiné",
+            "strong": "G2532",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2532",
+            "semanticNote": "Término original indexado en Juan 3:9."
+          }
+        ]
+      },
+      {
+        "verse": 10,
+        "rvr1960": "Respondió Jesús y le dijo: ¿Eres tú maestro de Israel, y no sabes esto?",
+        "diarioVivir": "Jesús le contestó: —¿Tú eres un respetado maestro judío y aún no entiendes estas cosas?",
+        "diarioVivirNote": "Juan 3:10 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Jesús le contestó: —¿Eres tú un maestro importante del pueblo de Israel y sin embargo no lo entiendes?",
+        "originalScript": "ἀπεκρίθη Ἰησοῦς καὶ εἶπεν αὐτῷ· σὺ εἶ ὁ διδάσκαλος τοῦ Ἰσραὴλ καὶ ταῦτα οὐ γινώσκεις;",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "ἀπεκρίθη",
+            "transliteration": "Griego Koiné",
+            "strong": "G611",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G611",
+            "semanticNote": "Término original indexado en Juan 3:10."
+          },
+          {
+            "word": "ἀπεκρίθη",
+            "transliteration": "Griego Koiné",
+            "strong": "G2424",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2424",
+            "semanticNote": "Término original indexado en Juan 3:10."
+          },
+          {
+            "word": "ἀπεκρίθη",
+            "transliteration": "Griego Koiné",
+            "strong": "G2532",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2532",
+            "semanticNote": "Término original indexado en Juan 3:10."
+          }
+        ]
+      },
+      {
+        "verse": 11,
+        "rvr1960": "De cierto, de cierto te digo, que lo que sabemos hablamos, y lo que hemos visto, testificamos; y no recibís nuestro testimonio.",
+        "diarioVivir": "Te aseguro que les contamos lo que sabemos y hemos visto, y ustedes todavía se niegan a creer nuestro testimonio.",
+        "diarioVivirNote": "Juan 3:11 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Te digo la verdad: nosotros hablamos de lo que sabemos. Contamos lo que hemos visto, pero ustedes no aceptan lo que decimos.",
+        "originalScript": "ἀμὴν ἀμὴν λέγω σοι ὅτι ὃ οἴδαμεν λαλοῦμεν καὶ ὃ ἑωράκαμεν μαρτυροῦμεν, καὶ τὴν μαρτυρίαν ἡμῶν οὐ λαμβάνετε.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "ἀμὴν",
+            "transliteration": "Griego Koiné",
+            "strong": "G281",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G281",
+            "semanticNote": "Término original indexado en Juan 3:11."
+          },
+          {
+            "word": "ἀμὴν",
+            "transliteration": "Griego Koiné",
+            "strong": "G3004",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3004",
+            "semanticNote": "Término original indexado en Juan 3:11."
+          },
+          {
+            "word": "ἀμὴν",
+            "transliteration": "Griego Koiné",
+            "strong": "G4771",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G4771",
+            "semanticNote": "Término original indexado en Juan 3:11."
+          }
+        ]
+      },
+      {
+        "verse": 12,
+        "rvr1960": "Si os he dicho cosas terrenales, y no creéis, ¿cómo creeréis si os dijere las celestiales?",
+        "diarioVivir": "Ahora bien, si no me creen cuando les hablo de cosas terrenales, ¿cómo creerán si les hablo de cosas celestiales?",
+        "diarioVivirNote": "Juan 3:12 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Les he hablado de cosas de la tierra y no creen ¿entonces cómo van a creer si les hablo de cosas del cielo?",
+        "originalScript": "εἰ τὰ ἐπίγεια εἶπον ὑμῖν καὶ οὐ πιστεύετε, πῶς ἐὰν εἴπω ὑμῖν τὰ ἐπουράνια πιστεύσετε;",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "εἰ",
+            "transliteration": "Griego Koiné",
+            "strong": "G1487",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1487",
+            "semanticNote": "Término original indexado en Juan 3:12."
+          },
+          {
+            "word": "εἰ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3588",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3588",
+            "semanticNote": "Término original indexado en Juan 3:12."
+          },
+          {
+            "word": "εἰ",
+            "transliteration": "Griego Koiné",
+            "strong": "G1919",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1919",
+            "semanticNote": "Término original indexado en Juan 3:12."
+          }
+        ]
+      },
+      {
+        "verse": 13,
+        "rvr1960": "Nadie subió al cielo, sino el que descendió del cielo; el Hijo del Hombre, que está en el cielo.",
+        "diarioVivir": "Nadie jamás fue al cielo y regresó, pero el Hijo del Hombre bajó del cielo.",
+        "diarioVivirNote": "Juan 3:13 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "El único que ha subido al cielo es el que bajó del cielo, el Hijo del hombre.",
+        "originalScript": "καὶ οὐδεὶς ἀναβέβηκεν εἰς τὸν οὐρανὸν εἰ μὴ ὁ ἐκ τοῦ οὐρανοῦ καταβάς, ὁ υἱὸς τοῦ ἀνθρώπου ὁ ὢν ἐν τῷ οὐρανῷ.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "καὶ",
+            "transliteration": "Griego Koiné",
+            "strong": "G2532",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2532",
+            "semanticNote": "Término original indexado en Juan 3:13."
+          },
+          {
+            "word": "καὶ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3762",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3762",
+            "semanticNote": "Término original indexado en Juan 3:13."
+          },
+          {
+            "word": "καὶ",
+            "transliteration": "Griego Koiné",
+            "strong": "G305",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G305",
+            "semanticNote": "Término original indexado en Juan 3:13."
+          }
+        ]
+      },
+      {
+        "verse": 14,
+        "rvr1960": "Y como Moisés levantó la serpiente en el desierto, así es necesario que el Hijo del Hombre sea levantado,",
+        "diarioVivir": "Y, así como Moisés levantó la serpiente de bronce en un poste en el desierto, así deberá ser levantado el Hijo del Hombre,",
+        "diarioVivirNote": "Juan 3:14 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "»Así como Moisés levantó una serpiente de metal en el desierto, así tiene que ser levantado el Hijo del hombre",
+        "originalScript": "καὶ καθὼς Μωϋσῆς ὕψωσεν τὸν ὄφιν ἐν τῇ ἐρήμῳ, οὕτως ὑψωθῆναι δεῖ τὸν υἱὸν τοῦ ἀνθρώπου,",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "καὶ",
+            "transliteration": "Griego Koiné",
+            "strong": "G2532",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2532",
+            "semanticNote": "Término original indexado en Juan 3:14."
+          },
+          {
+            "word": "καὶ",
+            "transliteration": "Griego Koiné",
+            "strong": "G2531",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2531",
+            "semanticNote": "Término original indexado en Juan 3:14."
+          },
+          {
+            "word": "καὶ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3475",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3475",
+            "semanticNote": "Término original indexado en Juan 3:14."
+          }
+        ]
+      },
+      {
+        "verse": 15,
+        "rvr1960": "para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.",
+        "diarioVivir": "para que todo el que crea en él tenga vida eterna.",
+        "diarioVivirNote": "Juan 3:15 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "para que todo el que crea en él tenga vida eterna.",
+        "originalScript": "ἵνα πᾶς ὁ πιστεύων ἐν αὐτῷ ἔχῃ ζωὴν αἰώνιον.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "ἵνα",
+            "transliteration": "Griego Koiné",
+            "strong": "G2443",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2443",
+            "semanticNote": "Término original indexado en Juan 3:15."
+          },
+          {
+            "word": "ἵνα",
+            "transliteration": "Griego Koiné",
+            "strong": "G3956",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3956",
+            "semanticNote": "Término original indexado en Juan 3:15."
+          },
+          {
+            "word": "ἵνα",
+            "transliteration": "Griego Koiné",
+            "strong": "G3588",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3588",
+            "semanticNote": "Término original indexado en Juan 3:15."
+          }
+        ]
+      },
+      {
+        "verse": 16,
+        "rvr1960": "Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.",
+        "diarioVivir": "»Pues Dios amó tanto al mundo que dio a su único Hijo, para que todo el que crea en él no se pierda, sino que tenga vida eterna.",
+        "diarioVivirNote": "Juan 3:16 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "»Dios amó tanto al mundo que dio a su Hijo único para que todo el que crea en él no se pierda, sino que tenga vida eterna.",
+        "originalScript": "οὕτως γὰρ ἠγάπησεν ὁ θεὸς τὸν κόσμον, ὥστε τὸν υἱὸν τὸν μονογενῆ ἔδωκεν, ἵνα πᾶς ὁ πιστεύων εἰς αὐτὸν μὴ ἀπόληται ἀλλ’ ἔχῃ ζωὴν αἰώνιον.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "οὕτως",
+            "transliteration": "Griego Koiné",
+            "strong": "G3779",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3779",
+            "semanticNote": "Término original indexado en Juan 3:16."
+          },
+          {
+            "word": "οὕτως",
+            "transliteration": "Griego Koiné",
+            "strong": "G1063",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1063",
+            "semanticNote": "Término original indexado en Juan 3:16."
+          },
+          {
+            "word": "οὕτως",
+            "transliteration": "Griego Koiné",
+            "strong": "G25",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G25",
+            "semanticNote": "Término original indexado en Juan 3:16."
+          }
+        ]
+      },
+      {
+        "verse": 17,
+        "rvr1960": "Porque no envió Dios a su Hijo al mundo para condenar al mundo, sino para que el mundo sea salvo por él.",
+        "diarioVivir": "Dios no envió a su Hijo al mundo para condenar al mundo, sino para salvarlo por medio de él.",
+        "diarioVivirNote": "Juan 3:17 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Dios no envió a su Hijo al mundo para condenar al mundo, sino para salvarlo por medio de él.",
+        "originalScript": "οὐ γὰρ ἀπέστειλεν ὁ θεὸς τὸν υἱὸν εἰς τὸν κόσμον ἵνα κρίνῃ τὸν κόσμον, ἀλλ’ ἵνα σωθῇ ὁ κόσμος δι’ αὐτοῦ.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "οὐ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3756",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3756",
+            "semanticNote": "Término original indexado en Juan 3:17."
+          },
+          {
+            "word": "οὐ",
+            "transliteration": "Griego Koiné",
+            "strong": "G1063",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1063",
+            "semanticNote": "Término original indexado en Juan 3:17."
+          },
+          {
+            "word": "οὐ",
+            "transliteration": "Griego Koiné",
+            "strong": "G649",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G649",
+            "semanticNote": "Término original indexado en Juan 3:17."
+          }
+        ]
+      },
+      {
+        "verse": 18,
+        "rvr1960": "El que en él cree, no es condenado; pero el que no cree, ya ha sido condenado, porque no ha creído en el nombre del unigénito Hijo de Dios.",
+        "diarioVivir": "»No hay condenación para todo el que cree en él, pero todo el que no cree en él ya ha sido condenado por no haber creído en el único Hijo de Dios.",
+        "diarioVivirNote": "Juan 3:18 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "El que crea en el Hijo de Dios no será condenado. Pero el que no cree ya ha sido condenado por no haber creído en el Hijo único de Dios.",
+        "originalScript": "ὁ πιστεύων εἰς αὐτὸν οὐ κρίνεται· ὁ μὴ πιστεύων ἤδη κέκριται, ὅτι μὴ πεπίστευκεν εἰς τὸ ὄνομα τοῦ μονογενοῦς υἱοῦ τοῦ θεοῦ.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "ὁ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3588",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3588",
+            "semanticNote": "Término original indexado en Juan 3:18."
+          },
+          {
+            "word": "ὁ",
+            "transliteration": "Griego Koiné",
+            "strong": "G4100",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G4100",
+            "semanticNote": "Término original indexado en Juan 3:18."
+          },
+          {
+            "word": "ὁ",
+            "transliteration": "Griego Koiné",
+            "strong": "G1519",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1519",
+            "semanticNote": "Término original indexado en Juan 3:18."
+          }
+        ]
+      },
+      {
+        "verse": 19,
+        "rvr1960": "Y esta es la condenación: que la luz vino al mundo, y los hombres amaron más las tinieblas que la luz, porque sus obras eran malas.",
+        "diarioVivir": "Esta condenación se basa en el siguiente hecho: la luz de Dios llegó al mundo, pero la gente amó más la oscuridad que la luz, porque sus acciones eran malvadas.",
+        "diarioVivirNote": "Juan 3:19 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "La gente del mundo será juzgada porque con sus malas acciones no quiso la luz que vino al mundo, sino que prefirió la oscuridad.",
+        "originalScript": "αὕτη δέ ἐστιν ἡ κρίσις, ὅτι τὸ φῶς ἐλήλυθεν εἰς τὸν κόσμον καὶ ἠγάπησαν οἱ ἄνθρωποι μᾶλλον τὸ σκότος ἢ τὸ φῶς· ἦν γὰρ αὐτῶν πονηρὰ τὰ ἔργα.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "αὕτη",
+            "transliteration": "Griego Koiné",
+            "strong": "G3778",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3778",
+            "semanticNote": "Término original indexado en Juan 3:19."
+          },
+          {
+            "word": "αὕτη",
+            "transliteration": "Griego Koiné",
+            "strong": "G1161",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1161",
+            "semanticNote": "Término original indexado en Juan 3:19."
+          },
+          {
+            "word": "αὕτη",
+            "transliteration": "Griego Koiné",
+            "strong": "G1510",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1510",
+            "semanticNote": "Término original indexado en Juan 3:19."
+          }
+        ]
+      },
+      {
+        "verse": 20,
+        "rvr1960": "Porque todo aquel que hace lo malo, aborrece la luz y no viene a la luz, para que sus obras no sean reprendidas.",
+        "diarioVivir": "Todos los que hacen el mal odian la luz y se niegan a acercarse a ella porque temen que sus pecados queden al descubierto,",
+        "diarioVivirNote": "Juan 3:20 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Todo el que odia la luz no se acerca a ella porque la luz muestra todo lo malo que ha hecho.",
+        "originalScript": "πᾶς γὰρ ὁ φαῦλα πράσσων μισεῖ τὸ φῶς καὶ οὐκ ἔρχεται πρὸς τὸ φῶς, ἵνα μὴ ἐλεγχθῇ τὰ ἔργα αὐτοῦ·",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "πᾶς",
+            "transliteration": "Griego Koiné",
+            "strong": "G3956",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3956",
+            "semanticNote": "Término original indexado en Juan 3:20."
+          },
+          {
+            "word": "πᾶς",
+            "transliteration": "Griego Koiné",
+            "strong": "G1063",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1063",
+            "semanticNote": "Término original indexado en Juan 3:20."
+          },
+          {
+            "word": "πᾶς",
+            "transliteration": "Griego Koiné",
+            "strong": "G3588",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3588",
+            "semanticNote": "Término original indexado en Juan 3:20."
+          }
+        ]
+      },
+      {
+        "verse": 21,
+        "rvr1960": "Mas el que practica la verdad viene a la luz, para que sea manifiesto que sus obras son hechas en Dios.",
+        "diarioVivir": "pero los que hacen lo correcto se acercan a la luz, para que otros puedan ver que están haciendo lo que Dios quiere.",
+        "diarioVivirNote": "Juan 3:21 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Pero el que practica la verdad se acerca a la luz para que muestre que sus hechos se hicieron por obra de Dios.",
+        "originalScript": "ὁ δὲ ποιῶν τὴν ἀλήθειαν ἔρχεται πρὸς τὸ φῶς, ἵνα φανερωθῇ αὐτοῦ τὰ ἔργα, ὅτι ἐν θεῷ ἐστιν εἰργασμένα.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "ὁ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3588",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3588",
+            "semanticNote": "Término original indexado en Juan 3:21."
+          },
+          {
+            "word": "ὁ",
+            "transliteration": "Griego Koiné",
+            "strong": "G1161",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1161",
+            "semanticNote": "Término original indexado en Juan 3:21."
+          },
+          {
+            "word": "ὁ",
+            "transliteration": "Griego Koiné",
+            "strong": "G4160",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G4160",
+            "semanticNote": "Término original indexado en Juan 3:21."
+          }
+        ]
+      },
+      {
+        "verse": 22,
+        "rvr1960": "Después de esto, vino Jesús con sus discípulos a la tierra de Judea, y estuvo allí con ellos, y bautizaba.",
+        "diarioVivir": "Luego Jesús y sus discípulos salieron de Jerusalén y se fueron al campo de Judea. Jesús pasó un tiempo allí con ellos, bautizando a la gente.",
+        "diarioVivirNote": "Juan 3:22 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Jesús y Juan el Bautista Después de esto, Jesús se fue con sus seguidores a la región de Judea. Se quedó allí con ellos y bautizaba.",
+        "originalScript": "Μετὰ ταῦτα ἦλθεν ὁ Ἰησοῦς καὶ οἱ μαθηταὶ αὐτοῦ εἰς τὴν Ἰουδαίαν γῆν, καὶ ἐκεῖ διέτριβεν μετ’ αὐτῶν καὶ ἐβάπτιζεν.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "Μετὰ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3326",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3326",
+            "semanticNote": "Término original indexado en Juan 3:22."
+          },
+          {
+            "word": "Μετὰ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3778",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3778",
+            "semanticNote": "Término original indexado en Juan 3:22."
+          },
+          {
+            "word": "Μετὰ",
+            "transliteration": "Griego Koiné",
+            "strong": "G2064",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2064",
+            "semanticNote": "Término original indexado en Juan 3:22."
+          }
+        ]
+      },
+      {
+        "verse": 23,
+        "rvr1960": "Juan bautizaba también en Enón, junto a Salim, porque había allí muchas aguas; y venían, y eran bautizados.",
+        "diarioVivir": "En ese tiempo, Juan el Bautista bautizaba en Enón, cerca de Salim, porque allí había mucha agua; y la gente iba a él para ser bautizada.",
+        "diarioVivirNote": "Juan 3:23 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Juan también estaba bautizando en Enón cerca de Salim, porque allí había mucha agua. La gente se acercaba a Juan para ser bautizada.",
+        "originalScript": "ἦν δὲ καὶ Ἰωάννης βαπτίζων ἐν Αἰνὼν ἐγγὺς τοῦ Σαλείμ, ὅτι ὕδατα πολλὰ ἦν ἐκεῖ, καὶ παρεγίνοντο καὶ ἐβαπτίζοντο·",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "ἦν",
+            "transliteration": "Griego Koiné",
+            "strong": "G1510",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1510",
+            "semanticNote": "Término original indexado en Juan 3:23."
+          },
+          {
+            "word": "ἦν",
+            "transliteration": "Griego Koiné",
+            "strong": "G1161",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1161",
+            "semanticNote": "Término original indexado en Juan 3:23."
+          },
+          {
+            "word": "ἦν",
+            "transliteration": "Griego Koiné",
+            "strong": "G2532",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2532",
+            "semanticNote": "Término original indexado en Juan 3:23."
+          }
+        ]
+      },
+      {
+        "verse": 24,
+        "rvr1960": "Porque Juan no había sido aún encarcelado.",
+        "diarioVivir": "(Eso ocurrió antes de que metieran a Juan en la cárcel).",
+        "diarioVivirNote": "Juan 3:24 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "En ese momento, todavía no habían metido a Juan en la cárcel.",
+        "originalScript": "οὔπω γὰρ ἦν βεβλημένος εἰς τὴν φυλακὴν Ἰωάννης.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "οὔπω",
+            "transliteration": "Griego Koiné",
+            "strong": "G3768",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3768",
+            "semanticNote": "Término original indexado en Juan 3:24."
+          },
+          {
+            "word": "οὔπω",
+            "transliteration": "Griego Koiné",
+            "strong": "G1063",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1063",
+            "semanticNote": "Término original indexado en Juan 3:24."
+          },
+          {
+            "word": "οὔπω",
+            "transliteration": "Griego Koiné",
+            "strong": "G1510",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1510",
+            "semanticNote": "Término original indexado en Juan 3:24."
+          }
+        ]
+      },
+      {
+        "verse": 25,
+        "rvr1960": "Entonces hubo discusión entre los discípulos de Juan y los judíos acerca de la purificación.",
+        "diarioVivir": "Surgió un debate entre los discípulos de Juan y cierto judío acerca de la purificación ceremonial.",
+        "diarioVivirNote": "Juan 3:25 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Luego, algunos de los seguidores de Juan discutían con un judío sobre la tradición de lavarse en las ceremonias y",
+        "originalScript": "ἐγένετο οὖν ζήτησις ἐκ τῶν μαθητῶν Ἰωάννου μετὰ Ἰουδαίου περὶ καθαρισμοῦ.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "ἐγένετο",
+            "transliteration": "Griego Koiné",
+            "strong": "G1096",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1096",
+            "semanticNote": "Término original indexado en Juan 3:25."
+          },
+          {
+            "word": "ἐγένετο",
+            "transliteration": "Griego Koiné",
+            "strong": "G3767",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3767",
+            "semanticNote": "Término original indexado en Juan 3:25."
+          },
+          {
+            "word": "ἐγένετο",
+            "transliteration": "Griego Koiné",
+            "strong": "G2214",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2214",
+            "semanticNote": "Término original indexado en Juan 3:25."
+          }
+        ]
+      },
+      {
+        "verse": 26,
+        "rvr1960": "Y vinieron a Juan y le dijeron: Rabí, mira que el que estaba contigo al otro lado del Jordán, de quien tú diste testimonio, bautiza, y todos vienen a él.",
+        "diarioVivir": "Entonces los discípulos de Juan fueron a decirle: —Rabí, el hombre que estaba contigo al otro lado del río Jordán, a quien identificaste como el Mesías, también está bautizando a la gente. Y todos van a él en lugar de venir a nosotros.",
+        "diarioVivirNote": "Juan 3:26 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "fueron a decirle a Juan: —Maestro, fíjate que ahora el hombre de quien diste testimonio, que estaba contigo al otro lado del Jordán, está bautizando a la gente y todos lo siguen.",
+        "originalScript": "καὶ ἦλθον πρὸς τὸν Ἰωάννην καὶ εἶπον αὐτῷ· ῥαββεί, ὃς ἦν μετὰ σοῦ πέραν τοῦ Ἰορδάνου, ᾧ σὺ μεμαρτύρηκας, ἴδε οὗτος βαπτίζει καὶ πάντες ἔρχονται πρὸς αὐτόν.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "καὶ",
+            "transliteration": "Griego Koiné",
+            "strong": "G2532",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2532",
+            "semanticNote": "Término original indexado en Juan 3:26."
+          },
+          {
+            "word": "καὶ",
+            "transliteration": "Griego Koiné",
+            "strong": "G2064",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2064",
+            "semanticNote": "Término original indexado en Juan 3:26."
+          },
+          {
+            "word": "καὶ",
+            "transliteration": "Griego Koiné",
+            "strong": "G4314",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G4314",
+            "semanticNote": "Término original indexado en Juan 3:26."
+          }
+        ]
+      },
+      {
+        "verse": 27,
+        "rvr1960": "Respondió Juan y dijo: No puede el hombre recibir nada, si no le fuere dado del cielo.",
+        "diarioVivir": "Juan respondió: —Nadie puede recibir nada a menos que Dios se lo conceda desde el cielo.",
+        "diarioVivirNote": "Juan 3:27 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Juan les respondió: —Nadie puede tener nada si Dios no se lo concede.",
+        "originalScript": "ἀπεκρίθη Ἰωάννης καὶ εἶπεν· οὐ δύναται ἄνθρωπος λαμβάνειν οὐδέν ἐὰν μὴ ᾖ δεδομένον αὐτῷ ἐκ τοῦ οὐρανοῦ.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "ἀπεκρίθη",
+            "transliteration": "Griego Koiné",
+            "strong": "G611",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G611",
+            "semanticNote": "Término original indexado en Juan 3:27."
+          },
+          {
+            "word": "ἀπεκρίθη",
+            "transliteration": "Griego Koiné",
+            "strong": "G2491",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2491",
+            "semanticNote": "Término original indexado en Juan 3:27."
+          },
+          {
+            "word": "ἀπεκρίθη",
+            "transliteration": "Griego Koiné",
+            "strong": "G2532",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2532",
+            "semanticNote": "Término original indexado en Juan 3:27."
+          }
+        ]
+      },
+      {
+        "verse": 28,
+        "rvr1960": "Vosotros mismos me sois testigos de que dije: Yo no soy el Cristo, sino que soy enviado delante de él.",
+        "diarioVivir": "Ustedes saben que les dije claramente: “Yo no soy el Mesías; estoy aquí sólo para prepararle el camino a él”.",
+        "diarioVivirNote": "Juan 3:28 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Ustedes mismos son testigos de que dije: “Yo no soy el Mesías”. Solamente soy el que Dios envió para prepararle el camino.",
+        "originalScript": "αὐτοὶ ὑμεῖς μοι μαρτυρεῖτε ὅτι εἶπον· οὐκ εἰμὶ ἐγὼ ὁ Χριστός, ἀλλ’ ὅτι ἀπεσταλμένος εἰμὶ ἔμπροσθεν ἐκείνου.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "αὐτοὶ",
+            "transliteration": "Griego Koiné",
+            "strong": "G846",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G846",
+            "semanticNote": "Término original indexado en Juan 3:28."
+          },
+          {
+            "word": "αὐτοὶ",
+            "transliteration": "Griego Koiné",
+            "strong": "G5210",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G5210",
+            "semanticNote": "Término original indexado en Juan 3:28."
+          },
+          {
+            "word": "αὐτοὶ",
+            "transliteration": "Griego Koiné",
+            "strong": "G1473",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1473",
+            "semanticNote": "Término original indexado en Juan 3:28."
+          }
+        ]
+      },
+      {
+        "verse": 29,
+        "rvr1960": "El que tiene la esposa, es el esposo; mas el amigo del esposo, que está a su lado y le oye, se goza grandemente de la voz del esposo; así pues, este mi gozo está cumplido.",
+        "diarioVivir": "Es el novio quien se casa con la novia, y el amigo del novio simplemente se alegra de poder estar al lado del novio y oír sus votos. Por lo tanto, oír que él tiene éxito me llena de alegría.",
+        "diarioVivirNote": "Juan 3:29 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "La novia únicamente es del novio, pero el amigo del novio espera y está atento para cuando él venga. El amigo se alegra cuando escucha la voz del novio. Esa es la misma alegría que siento ahora que él está aquí.",
+        "originalScript": "ὁ ἔχων τὴν νύμφην νυμφίος ἐστίν· ὁ δὲ φίλος τοῦ νυμφίου, ὁ ἑστηκὼς καὶ ἀκούων αὐτοῦ, χαρᾷ χαίρει διὰ τὴν φωνὴν τοῦ νυμφίου. αὕτη οὖν ἡ χαρὰ ἡ ἐμὴ πεπλήρωται.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "ὁ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3588",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3588",
+            "semanticNote": "Término original indexado en Juan 3:29."
+          },
+          {
+            "word": "ὁ",
+            "transliteration": "Griego Koiné",
+            "strong": "G2192",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2192",
+            "semanticNote": "Término original indexado en Juan 3:29."
+          },
+          {
+            "word": "ὁ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3565",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3565",
+            "semanticNote": "Término original indexado en Juan 3:29."
+          }
+        ]
+      },
+      {
+        "verse": 30,
+        "rvr1960": "Es necesario que él crezca, pero que yo mengüe.",
+        "diarioVivir": "Él debe tener cada vez más importancia y yo, menos.",
+        "diarioVivirNote": "Juan 3:30 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Ahora a él se le debe poner más atención y a mí menos.",
+        "originalScript": "ἐκεῖνον δεῖ αὐξάνειν, ἐμὲ δὲ ἐλαττοῦσθαι.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "ἐκεῖνον",
+            "transliteration": "Griego Koiné",
+            "strong": "G1565",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1565",
+            "semanticNote": "Término original indexado en Juan 3:30."
+          },
+          {
+            "word": "ἐκεῖνον",
+            "transliteration": "Griego Koiné",
+            "strong": "G1163",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1163",
+            "semanticNote": "Término original indexado en Juan 3:30."
+          },
+          {
+            "word": "ἐκεῖνον",
+            "transliteration": "Griego Koiné",
+            "strong": "G837",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G837",
+            "semanticNote": "Término original indexado en Juan 3:30."
+          }
+        ]
+      },
+      {
+        "verse": 31,
+        "rvr1960": "El que de arriba viene, es sobre todos; el que es de la tierra, es terrenal, y cosas terrenales habla; el que viene del cielo, es sobre todos.",
+        "diarioVivir": "»Él vino de lo alto y es superior a cualquier otro. Nosotros somos de la tierra y hablamos de cosas terrenales, pero él vino del cielo y es superior a todos.",
+        "diarioVivirNote": "Juan 3:31 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "El que viene de arriba »El que viene de arriba es más importante que todo el mundo. El que es de la tierra pertenece a la tierra y habla de lo que pasa en la tierra, pero el que viene del cielo es el más importante de todos.",
+        "originalScript": "ὁ ἄνωθεν ἐρχόμενος ἐπάνω πάντων ἐστίν· ὁ ὢν ἐκ τῆς γῆς ἐκ τῆς γῆς ἐστιν καὶ ἐκ τῆς γῆς λαλεῖ. ὁ ἐκ τοῦ οὐρανοῦ ἐρχόμενος",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "ὁ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3588",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3588",
+            "semanticNote": "Término original indexado en Juan 3:31."
+          },
+          {
+            "word": "ὁ",
+            "transliteration": "Griego Koiné",
+            "strong": "G509",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G509",
+            "semanticNote": "Término original indexado en Juan 3:31."
+          },
+          {
+            "word": "ὁ",
+            "transliteration": "Griego Koiné",
+            "strong": "G2064",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2064",
+            "semanticNote": "Término original indexado en Juan 3:31."
+          }
+        ]
+      },
+      {
+        "verse": 32,
+        "rvr1960": "Y lo que vio y oyó, esto testifica; y nadie recibe su testimonio.",
+        "diarioVivir": "Él da testimonio de lo que ha visto y oído, ¡pero qué pocos creen en lo que les dice!",
+        "diarioVivirNote": "Juan 3:32 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Da testimonio de lo que ha visto y oído, pero nadie acepta su testimonio.",
+        "originalScript": "ὃ ἑώρακεν καὶ ἤκουσεν μαρτυρεῖ, καὶ τὴν μαρτυρίαν αὐτοῦ οὐδεὶς λαμβάνει.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "ὃ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3739",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3739",
+            "semanticNote": "Término original indexado en Juan 3:32."
+          },
+          {
+            "word": "ὃ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3708",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3708",
+            "semanticNote": "Término original indexado en Juan 3:32."
+          },
+          {
+            "word": "ὃ",
+            "transliteration": "Griego Koiné",
+            "strong": "G2532",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2532",
+            "semanticNote": "Término original indexado en Juan 3:32."
+          }
+        ]
+      },
+      {
+        "verse": 33,
+        "rvr1960": "El que recibe su testimonio, éste atestigua que Dios es veraz.",
+        "diarioVivir": "Todo el que acepta su testimonio puede confirmar que Dios es veraz.",
+        "diarioVivirNote": "Juan 3:33 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "El que acepta el testimonio de Jesús demuestra que Dios es verdadero.",
+        "originalScript": "ὁ λαβὼν αὐτοῦ τὴν μαρτυρίαν ἐσφράγισεν ὅτι ὁ θεὸς ἀληθής ἐστιν.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "ὁ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3588",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3588",
+            "semanticNote": "Término original indexado en Juan 3:33."
+          },
+          {
+            "word": "ὁ",
+            "transliteration": "Griego Koiné",
+            "strong": "G2983",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G2983",
+            "semanticNote": "Término original indexado en Juan 3:33."
+          },
+          {
+            "word": "ὁ",
+            "transliteration": "Griego Koiné",
+            "strong": "G846",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G846",
+            "semanticNote": "Término original indexado en Juan 3:33."
+          }
+        ]
+      },
+      {
+        "verse": 34,
+        "rvr1960": "Porque el que Dios envió, las palabras de Dios habla; pues Dios no da el Espíritu por medida.",
+        "diarioVivir": "Pues él es enviado por Dios y habla las palabras de Dios, porque Dios le da el Espíritu sin límites.",
+        "diarioVivirNote": "Juan 3:34 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "Dios envió a Jesús quien dice lo mismo que Dios dice porque Dios le da todo el poder de su Espíritu.",
+        "originalScript": "ὃν γὰρ ἀπέστειλεν ὁ θεός, τὰ ῥήματα τοῦ θεοῦ λαλεῖ· οὐ γὰρ ἐκ μέτρου δίδωσιν τὸ πνεῦμα.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "ὃν",
+            "transliteration": "Griego Koiné",
+            "strong": "G3739",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3739",
+            "semanticNote": "Término original indexado en Juan 3:34."
+          },
+          {
+            "word": "ὃν",
+            "transliteration": "Griego Koiné",
+            "strong": "G1063",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1063",
+            "semanticNote": "Término original indexado en Juan 3:34."
+          },
+          {
+            "word": "ὃν",
+            "transliteration": "Griego Koiné",
+            "strong": "G649",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G649",
+            "semanticNote": "Término original indexado en Juan 3:34."
+          }
+        ]
+      },
+      {
+        "verse": 35,
+        "rvr1960": "El Padre ama al Hijo, y todas las cosas ha entregado en su mano.",
+        "diarioVivir": "El Padre ama a su Hijo y ha puesto todo en sus manos.",
+        "diarioVivirNote": "Juan 3:35 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "El Padre ama al Hijo y le ha dado poder sobre todo.",
+        "originalScript": "ὁ πατὴρ ἀγαπᾷ τὸν υἱόν, καὶ πάντα δέδωκεν ἐν τῇ χειρὶ αὐτοῦ.",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "ὁ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3588",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3588",
+            "semanticNote": "Término original indexado en Juan 3:35."
+          },
+          {
+            "word": "ὁ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3962",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3962",
+            "semanticNote": "Término original indexado en Juan 3:35."
+          },
+          {
+            "word": "ὁ",
+            "transliteration": "Griego Koiné",
+            "strong": "G25",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G25",
+            "semanticNote": "Término original indexado en Juan 3:35."
+          }
+        ]
+      },
+      {
+        "verse": 36,
+        "rvr1960": "El que cree en el Hijo tiene vida eterna; pero el que rehúsa creer en el Hijo no verá la vida, sino que la ira de Dios está sobre él.",
+        "diarioVivir": "Los que creen en el Hijo de Dios tienen vida eterna. Los que no obedecen al Hijo nunca tendrán vida eterna, sino que permanecen bajo la ira del juicio de Dios.",
+        "diarioVivirNote": "Juan 3:36 — Texto comparado entre Reina-Valera 1960 y NTV (base Diario Vivir).",
+        "tla": "El que cree en el Hijo tiene vida eterna. En cambio, el que lo rechaza nunca tendrá esa vida, sino que la ira de Dios permanece sobre él.",
+        "originalScript": "ὁ πιστεύων εἰς τὸν υἱὸν ἔχει ζωὴν αἰώνιον· ὁ ἀπειθῶν τῷ υἱῷ οὐκ ὄψεται ζωήν, ἀλλ’ ἡ ὀργὴ τοῦ θεοῦ μένει ἐπ’ αὐτόν,",
+        "originalTranslit": "",
+        "originalLanguage": "Griego",
+        "manuscriptWitness": "Códice Sinaítico (א) · Códice Vaticano (B) · Ed. Tischendorf",
+        "lexicon": [
+          {
+            "word": "ὁ",
+            "transliteration": "Griego Koiné",
+            "strong": "G3588",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G3588",
+            "semanticNote": "Término original indexado en Juan 3:36."
+          },
+          {
+            "word": "ὁ",
+            "transliteration": "Griego Koiné",
+            "strong": "G4100",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G4100",
+            "semanticNote": "Término original indexado en Juan 3:36."
+          },
+          {
+            "word": "ὁ",
+            "transliteration": "Griego Koiné",
+            "strong": "G1519",
+            "morphology": "Ed. Tischendorf",
+            "gloss": "Referencia Strong G1519",
+            "semanticNote": "Término original indexado en Juan 3:36."
+          }
+        ]
+      }
+    ]
+  }
+}

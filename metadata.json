@@ -1,0 +1,8 @@
+{
+  "name": "Remix Códice — Biblioteca del Predicador",
+  "description": "Plataforma de estudio bíblico profundo, manuscritos históricos digitalizados, análisis comparativo multiversión, exégesis con IA en tiempo real y cuaderno homilético.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
